@@ -1,0 +1,30 @@
+Third-Party Notices
+===================
+
+This repository includes the third-party material identified below. The
+licenses listed here apply to the identified components. Model weights are
+distributed separately under the terms linked from README.md.
+
+MONAI
+-----
+
+Source: https://github.com/Project-MONAI/model-zoo
+Copyright (c) MONAI Consortium
+License: Apache License, Version 2.0
+
+The MONAI-derived files in NV-Segment-CT/scripts and NV-Segment-CTMR/scripts
+retain their original MONAI copyright and Apache license notices.
+The complete Apache 2.0 license text is in third_party/licenses/Apache-2.0.txt.
+
+intensity-normalization 2.2.4
+-----------------------------
+
+Source: https://github.com/jcreinhold/intensity-normalization/tree/v2.2.4
+Copyright (c) 2023, Jacob Reinhold
+License: Apache License, Version 2.0
+
+Location: NV-Segment-CTMR/brain_t1_preprocess/intensity_normalization
+
+The package's declared version, author, copyright, and license are retained
+in its __init__.py. Its upstream v2.2.4 LICENSE is included in that directory.
+The complete Apache 2.0 license text is in third_party/licenses/Apache-2.0.txt.
